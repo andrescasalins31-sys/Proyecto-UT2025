@@ -1,0 +1,234 @@
+/* === ESTRUCTURA PRINCIPAL === */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* === SIDEBAR === */
+.sidebar {
+  width: 260px;
+  background-color: #006bd7; /* verde institucional */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 12px 0;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: background 0.3s, transform 0.1s;
+}
+
+.sidebar a:hover {
+  background-color: #0d1b50;
+  transform: scale(1.02);
+}
+
+/* === LOGOS === */
+.logos-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Tamaños individuales */
+.logo-alcaldia {
+  align-self: center;
+  width: 220px;
+  height: auto;
+}
+
+.logo-contratista {
+  width: 190px;
+  align-self: center;
+  height: auto;
+}
+
+
+/* === CONTENIDO PRINCIPAL === */
+.content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+/* === BOTONES GENERALES === */
+button {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin: 10px 5px 0 0;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #006bd7;
+}
+.estado-proyecto {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.estado-proyecto h2 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.buscador-barrio {
+  margin-bottom: 15px;
+  padding: 8px;
+  width: 100%;
+  max-width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.tabla-estado {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-estado th, .tabla-estado td {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.tabla-estado th {
+  background-color: #006bd7;
+  color: white;
+}
+.estado-container {
+  padding: 20px;
+}
+
+.botones-exportar {
+  margin-bottom: 15px;
+}
+
+.botones-exportar button {
+  margin-right: 10px;
+  padding: 8px 15px;
+  border: none;
+  background-color: #006bd7;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.botones-exportar button:hover {
+  background-color: #263691;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 8px;
+}
+
+th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.totales {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #f0f9f4;
+  border-radius: 10px;
+  font-size: 16px;
+}
+.acciones-superiores {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.btn-mapa {
+  background-color: #006bd7;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.btn-mapa:hover {
+  background-color: #263691;
+}
+.barrio-link {
+  color: #1d72b8;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.barrio-link:hover {
+  color: #0e4f85;
+}
+
+.btn-regresar {
+  background-color: #444;
+  color: white;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.btn-regresar:hover {
+  background-color: #222;
+}
+.buscador-beneficiarios {
+  margin: 10px 0;
+  text-align: left;
+}
+
+.buscador-beneficiarios input {
+  width: 60%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}

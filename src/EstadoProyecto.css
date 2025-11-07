@@ -1,0 +1,46 @@
+.estado-container {
+  padding: 20px;
+}
+
+.botones-exportar {
+  margin-bottom: 15px;
+}
+
+.botones-exportar button {
+  margin-right: 10px;
+  padding: 8px 15px;
+  border: none;
+  background-color: #00843d;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.botones-exportar button:hover {
+  background-color: #006b31;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 8px;
+}
+
+th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.totales {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #f0f9f4;
+  border-radius: 10px;
+  font-size: 16px;
+}
